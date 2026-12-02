@@ -62,6 +62,13 @@
     - role: base
     - role: ssh
 
+- name: PHP Swarm
+  hosts: phpswarm
+  roles:
+    - role: base
+    - role: ssh
+    - role: phpswarm
+
 - name: docker linux
   hosts: docker
   roles:
